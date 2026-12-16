@@ -1,0 +1,16 @@
+# Maven build output
+target/
+
+# Runtime conversion history
+data/
+
+# NetBeans private files
+nbproject/private/
+
+# Other IDE files
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
